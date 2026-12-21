@@ -1,7 +1,8 @@
 $(function() {
   var $grid = $('.gridder').isotope({
     itemSelector: '.grid-item',
-    percentPosition: true
+    percentPosition: true,
+    layoutMode: 'masonry'
   });
   
   // filter items on button click
