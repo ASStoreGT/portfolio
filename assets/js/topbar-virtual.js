@@ -4,6 +4,10 @@ $(function() {
     percentPosition: true,
     layoutMode: 'masonry'
   });
+
+  $grid.imagesLoaded().progress(function () {
+    $grid.isotope('layout');
+  });
   
   // filter items on button click
   $('.filterable-button').on( 'click', 'button', function() {
